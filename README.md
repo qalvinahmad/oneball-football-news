@@ -34,6 +34,11 @@ Flutter, ESPN's public (unofficial) scoreboard data, Vercel.
 
 OneBall is not affiliated with ESPN or any league or club. Names and crests belong to their owners.
 
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
 ## Source
 
 The code is in a private repository.
